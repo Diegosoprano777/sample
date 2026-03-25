@@ -27,7 +27,7 @@ SECRET_KEY = os.environ.get('SECRET KEY',default='your secret key')
 DEBUG = True
 DEBUG = 'RENDER' not in os.environ
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['sample-s0ps.onrender.com']
 
 RENDER_EXTERNAL_HOSTNAME=os.environ.get('RENDER_EXTERNAL_HOSTNAME ')
 # Application definition
